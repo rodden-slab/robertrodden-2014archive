@@ -1,0 +1,141 @@
+
+body, html, td, font, div, p {
+    FONT-WEIGHT: normal;
+    FONT-SIZE: 11px;
+    COLOR: #000000;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+
+	}
+	
+p {
+	color: #000000;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 9px;
+	font-weight: normal;
+	line-height : 10pt;
+}
+.style1 {
+	font-size: 13px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.style7 {font-size: 11px; }
+.style8 {
+font-size: 13px;
+	font-family: Arial, Helvetica, sans-serif;
+ }
+.style9 {
+	font-size: 14px;
+	font-weight: bold;
+
+.style5 {
+	font-size: 12px; 
+	font-family: Arial, Helvetica, sans-serif; 
+}
+.small {
+	color: #000000;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 9px;
+	font-weight: normal;
+	line-height : 10px;
+}
+
+H2 {
+	color: #000000;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.pagetitle {
+	margin-bottom: -10px;
+}
+
+.showtitle {	
+	color: #000000;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 14px;
+	font-weight: 700;
+	margin-bottom: -15px;
+}
+
+.showtime {	
+	color: #000000;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 8px;
+	font-weight: bold;
+}
+
+.note {	
+	color: #000000;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 8pt;
+	font-weight: normal;
+}
+
+SELECT
+{
+    COLOR: #000000;
+    BACKGROUND-COLOR: #3399ff;
+    FONT-FAMILY: Verdana, Arial;
+    FONT-SIZE: 3mm;
+    FONT-WEIGHT: normal;
+	margin-bottom: 5px;
+
+}
+
+LI
+{
+    COLOR: #000000;
+    FONT-FAMILY: Verdana, Arial;
+    FONT-SIZE: 9px;
+    FONT-WEIGHT: normal;
+	line-height : 12pt;
+}
+
+
+/* Link Styles */
+
+a:link {
+	color: #6086AD;
+	font-family: Verdana, Arial, sans-serif;
+	text-decoration: none;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+a:active {
+	color: #6086AD;
+	font-family: Verdana, Arial, sans-serif;
+	text-decoration: underline;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+a:hover {
+	color: #000000;
+	font-family: Verdana, Arial, sans-serif;
+	text-decoration: none;
+	font-size: 12px;
+}
+
+a:visited {
+	color: #6086AD;
+	font-family: Verdana, Arial, sans-serif;
+	text-decoration: underline;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.floatimgleft {
+float:left;
+margin-top:10px;
+margin-right:10px;
+margin-bottom:10px;
+}
+
+.floatimgright {
+float:right;
+margin-top:10px;
+margin-left:10px;
+margin-bottom:10px;
+}

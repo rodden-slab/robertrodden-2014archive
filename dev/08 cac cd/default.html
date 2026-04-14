@@ -1,0 +1,162 @@
+<html><head><title>CAC 2008 Transportation Resource Library</title>
+<link rel=stylesheet type="text/css" href="acpa/style.css">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">
+<!--
+body,td,th {
+	color: #00866;
+}
+body {
+	background-image: url(acpa/bg.gif);
+}
+-->
+</style>
+
+<script type="text/JavaScript">
+<!--
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+<script type="text/javascript">
+
+function hideLayer(whichLayer) {
+if (document.getElementById) {
+// this is the way the standards work
+document.getElementById(whichLayer).style.visibility = "hidden";
+}
+else if (document.all) {
+// this is the way old msie versions work
+document.all[whichlayer].style.visibility = "hidden";
+}
+else if (document.layers) {
+// this is the way nn4 works
+document.layers[whichLayer].visibility = "hidden";
+}
+}
+
+
+function handleClick(whichClick) {
+
+if (whichClick == "hide it") {
+// then the user wants to hide the layer
+hideLayer("boxthing");
+
+}
+else if (whichClick == "show it") {
+// then the user wants to show the layer
+showLayer("boxthing");
+}
+
+}
+
+</script>
+<noscript><span class="acpab"><em>You must have JavaScript enabled to execute this search engine.</em> Upon enabling JavaScript, you will have access to the menu below, as well as an interactive search interface that allows you to search any combination of words inside of every ACPA publication ... instantaneously.<br><br><b>For Internet Explorer Users: </b>To allow the search engine to be executed, right-click on the information bar and select "<b>Allow Blocked Content</b>".<br><br>Or correct the security options:<br><b>Tools &gt; Internet Options &gt; Advanced &gt; Security &gt; Allow active content to run in files on My Computer</b>.<br><br></span></noscript>
+</head><body>
+  <script>
+if (!document.layers)
+document.write('<div id="divStayTopLeft" style="position:absolute">')
+  </script>
+  <script language="JavaScript" type="text/javascript">
+
+/*
+Floating Menu script-  Roy Whittle (http://www.javascript-fx.com/)
+Script featured on/available at http://www.dynamicdrive.com/
+This notice must stay intact for use
+*/
+
+//Enter "frombottom" or "fromtop"
+var verticalpos="fromtop"
+
+if (!document.layers)
+document.write('</div>')
+
+function JSFX_FloatTopDiv()
+{
+	var startX = 0,
+	startY = 0;
+	var ns = (navigator.appName.indexOf("Netscape") != -1);
+	var d = document;
+	function ml(id)
+	{
+		var el=d.getElementById?d.getElementById(id):d.all?d.all[id]:d.layers[id];
+		if(d.layers)el.style=el;
+		el.sP=function(x,y){this.style.left=x;this.style.top=y;};
+		el.x = startX;
+		if (verticalpos=="fromtop")
+		el.y = startY;
+		else{
+		el.y = ns ? pageYOffset + innerHeight : document.body.scrollTop + document.body.clientHeight;
+		el.y -= startY;
+		}
+		return el;
+	}
+	window.stayTopLeft=function()
+	{
+		if (verticalpos=="fromtop"){
+		var pY = ns ? pageYOffset : document.body.scrollTop;
+		ftlObj.y += (pY + startY - ftlObj.y)/8;
+		}
+		else{
+		var pY = ns ? pageYOffset + innerHeight : document.body.scrollTop + document.body.clientHeight;
+		ftlObj.y += (pY - startY - ftlObj.y)/8;
+		}
+		ftlObj.sP(ftlObj.x, ftlObj.y);
+		setTimeout("stayTopLeft()", 10);
+	}
+	ftlObj = ml("divStayTopLeft");
+	stayTopLeft();
+}
+JSFX_FloatTopDiv();
+
+</script>
+  <table width="500" border="0" align="center" cellpadding="10" cellspacing="0">
+    <tr>
+      <td colspan="2" bgcolor="#FFFFFF" class="menu" scope="col"><div align="left" class="acpab">
+        <p align="center" class="head"><strong>2008 Transportation Resource Library CD<br>
+          Centre de ressources sur les transports  2008</strong></p>
+        <p>This CD contains various publications from  the Cement Association of Canada (CAC) and the American Concrete Pavement Association (ACPA). All publications are in PDF format and completely indexed, allowing you to easily search all of the publications for any keyword(s). There are 180 publications in English and 30 publications in French. </p>
+        <p>Ce   CD contient plusieurs publications de l'Association Canadienne du Ciment (ACC)   et de l'American Concrete Pavement Association (ACPA). Toutes les publications   sont en format PDF et incluent un index complet qui facilite la recherche par   mots-cl&eacute;s dans toutes les publications. Il y a 180 publications en anglais et 30   publications en fran&ccedil;ais.</p>
+      </div><hr></td>
+    </tr>
+    <tr>
+      <td colspan="2" bgcolor="#FFFFFF" class="acpab" scope="col"><div align="center">        
+        <p>Please choose which portion of this CD you would like to browse:<br>
+          <br>
+          <a href="searche.html">English</a> or <a href="searchf.html">French</a></p>
+        <p>Choisisez   la section du CD que vous souhaitez consulter:</p>
+        <p><a href="searche.html">Anglais</a> ou <a href="searchf.html">Français</a></p>
+      </div>
+        <br>
+        <hr></td>
+    </tr>
+    <tr>
+      <td width="47%" bgcolor="#FFFFFF" scope="col"><div align="center"><img src="acpa/CAC.png"><br>
+        <span class="acpab">Cement Association of Canada<br>
+        <a href="http://www.cement.ca/" target="_blank">www.cement.ca</a></span></div></td>
+      <td bgcolor="#FFFFFF" class="acpab" scope="col"><div align="center"><img src="acpa/ACPA.png" width="87" height="44"><br>
+        American Concrete Pavement Association<br>
+        <a href="http://www.pavement.com/" target="_blank">www.pavement.com</a></div></td>
+    </tr>
+</table>
+</body></html>

@@ -1,0 +1,92 @@
+
+body, td, tr, p{
+  color: #02123A;
+  font-family: arial, sans-serif;
+  font-size: 10pt;
+}
+
+.acpares{
+  font-size: 12pt;
+}
+
+.acpab{
+  color: #ffffff;
+}
+
+.acpab a:link         {color: #02123A}
+.acpab a:visited      {color: #02123A}
+.acpab a:link:hover   {color: #B6B3C0}
+.acpab a:visited:hover{color: #B6B3C0}
+
+.acpac{
+  color: #ffffff;
+}
+
+.acpac a:link         {color: #ffffff}
+.acpac a:visited      {color: #ffffff}
+.acpac a:link:hover   {color: #ffffff}
+.acpac a:visited:hover{color: #ffffff}
+
+.acpainfotop{
+  font-size: 8pt;
+  font-family: verdana, arial, sans-serif;
+}
+
+.acpainfo{
+  font-size: 8pt;
+  font-family: verdana, arial, sans-serif;
+  background-color: #B6B3C0;
+}
+
+.acpanav{
+  font-size: 13pt;
+  font-family: verdana, arial, sans-serif;
+}
+
+.acpahelp, .acpahelp p{
+  font-size: 7pt;
+  font-family: verdana, arial, sans-serif;
+  color: #B6B3C0;
+}
+
+.acpapag{
+  font-size: 12pt;
+}
+
+.menu {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #ffffff;
+}
+.menu a:link {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #ffffff;
+	
+}
+.menu a:visited {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #ffffff;
+}
+.menu a:hover {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #B6B3C0;
+}
+.menu a:active {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #B6B3C0;
+}
+.head {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12pt;
+	color: #6086AD;
+}
+
+a:link         {color: #02123A}
+a:visited      {color: #02123A}
+a:active       {color: #B6B3C0}
+a:link:hover   {color: #B6B3C0}
+a:visited:hover{color: #B6B3C0}
